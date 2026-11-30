@@ -1,0 +1,7 @@
+Flask>=3.0
+joblib>=1.3
+numpy
+scipy
+# Colab wali scikit-learn version yahan pin karein (Colab mein: import sklearn; print(sklearn.__version__)).
+# Example: scikit-learn==1.6.1
+scikit-learn
